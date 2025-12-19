@@ -83,7 +83,7 @@ async function buscarId(cidade) {
 
     
     let semDuplicadas = limparCidadesDuplicadas(objetoCidade)
-    console.log(semDuplicadas)
+    
 
     if(semDuplicadas.length === 0){
         msnErro.textContent = 'Cidade não encontrada'
@@ -180,13 +180,18 @@ function limparCidadesDuplicadas(dados){
     
 
         dados.forEach(elemento =>{
+        let idFixed = elemento.id
+        let id = idFixed.toString().split('')
+        let idFinal = id[0]
         let latFixed = elemento.lat.toFixed(0)
         let lonFixed = elemento.lon.toFixed(0)
         let nomeElemento = elemento.nome 
        
-        cidades.set(`${latFixed}, ${lonFixed}`, {id: elemento.id, nome: nomeElemento, pais: elemento.pais, lat: latFixed, lon: lonFixed})    
+
+        cidades.set(idFinal, {id: elemento.id, nome: nomeElemento, pais: elemento.pais, lat: latFixed, lon: lonFixed})    
     })
     const listaCidades = Array.from(cidades.values())
+    console.log(listaCidades)
     return listaCidades
 }
 
