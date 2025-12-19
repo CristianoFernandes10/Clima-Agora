@@ -1,0 +1,2 @@
+# Clima-Agora
+Aplicação de clima desenvolvida com HTML, CSS e JavaScript puro, utilizando a API da OpenWeather. O projeto realiza buscas por cidades brasileiras, trata cidades com nomes iguais utilizando o ID da API e remove resultados duplicados com Map. Trabalhei com async/await, manipulação do DOM, controle de fluxo assíncrono, tratamento de erros e otimização de performance para listas grandes.
