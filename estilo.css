@@ -8,25 +8,13 @@ body{
     font-family: "Roboto", sans-serif;
     display: flex;
     justify-content: center;
-    background-image: url(./assets/background3.jpg);
+    background-image:linear-gradient(black 20%,rgb(57, 57, 161), rgb(243, 243, 116) 80%);
     background-repeat: no-repeat;
     background-size: cover;
     height: 100vh;
     
 }
 
-@media screen and (min-width:425px){
-    body{
-        background-image: url(./assets/backgroundDesk.jpg);
-        background-position: center;
-    }
-}
-@media screen and (min-width:555px){
-    body{
-        background-image: url(./assets/backgroundDesk2.jpg);
-        background-position: center;
-    }
-}
 
 .logo{
     width: 100% ;
@@ -41,7 +29,7 @@ body{
     padding: 1rem;
     text-align: center;
     flex-direction: column;
-    gap: 3rem;
+    gap: 1rem;
     
 }
 

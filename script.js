@@ -182,10 +182,11 @@ function limparCidadesDuplicadas(dados){
         dados.forEach(elemento =>{
         let idFixed = elemento.id
         let id = idFixed.toString().split('')
-        let idFinal = id[0]
+        let idFinal = id.slice(0,4).join('')
         let latFixed = elemento.lat.toFixed(0)
         let lonFixed = elemento.lon.toFixed(0)
         let nomeElemento = elemento.nome 
+        console.log(idFinal)
        
 
         cidades.set(idFinal, {id: elemento.id, nome: nomeElemento, pais: elemento.pais, lat: latFixed, lon: lonFixed})    
